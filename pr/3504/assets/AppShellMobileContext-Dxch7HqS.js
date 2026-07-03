@@ -1,0 +1,1 @@
+import{aj as e}from"./iframe-7pWd1zV0.js";const o={isMobile:!1,isMobileNavOpen:!1,toggleMobileNav:()=>{},openMobileNav:()=>{},closeMobileNav:()=>{},isMobileNavEnabled:!1,hasAutoToggle:!0},l=e.createContext(o);l.displayName="AppShellMobileContext";function t(){return e.use(l)}export{l as A,t as u};
